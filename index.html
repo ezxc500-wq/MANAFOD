@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="menu-container">
+        <h1>Painel de Pedidos 🍔</h1>
+        <p class="subtitle">Clique nos botões para adicionar itens e atualizar as quantidades</p>
+
+        <div class="grid-botoes">
+            <!-- Item 1: Cachorro Quente -->
+            <div class="card-item">
+                <button onclick="adicionarItem('cachorroQuente')">🌭 Cachorro Quente</button>
+                <div class="contador">Qtd: <span id="qtd-cachorroQuente">1</span></div>
+            </div>
+
+            <!-- Item 2: Lanche -->
+            <div class="card-item">
+                <button onclick="adicionarItem('lanche')">🍔 Lanche</button>
+                <div class="contador">Qtd: <span id="qtd-lanche">1</span></div>
+            </div>
+
+            <!-- Item 3: Arroz Doce -->
+            <div class="card-item">
+                <button onclick="adicionarItem('arrozDoce')">🍚 Arroz Doce</button>
+                <div class="contador">Qtd: <span id="qtd-arrozDoce">1</span></div>
+            </div>
+
+            <!-- Item 4: Açaí -->
+            <div class="card-item">
+                <button onclick="adicionarItem('acai')">🍧 Açaí</button>
+                <div class="contador">Qtd: <span id="qtd-acai">1</span></div>
+            </div>
+        </div>
+
+        <button class="btn-reset" onclick="resetarContadores()">Zerar Tudo</button>
+    </div>
+
+    <!-- Vinculando o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
